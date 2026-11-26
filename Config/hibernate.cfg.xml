@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/mydatabase?sslMode=DISABLED&amp;allowPublicKeyRetrieval=true</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">rootpassword</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <!--
+            Possible values
+            validate, create-only, drop, update, create, create-drop, none
+
+            If set to none you have to create the tables in the database
+            yourselves.
+        -->
+        <property name="hibernate.hbm2ddl.auto">none</property>
+        <!--
+            These are our entities (tables)
+        <mapping class="namespace.ClassName" />
+        -->
+    </session-factory>
+</hibernate-configuration>
