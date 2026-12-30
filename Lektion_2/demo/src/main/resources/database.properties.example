@@ -1,0 +1,5 @@
+
+# Kopiera till database.properties och fyll i korrekt värden
+db.url=
+db.user=
+db.password=
